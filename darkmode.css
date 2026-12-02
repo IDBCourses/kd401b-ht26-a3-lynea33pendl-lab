@@ -1,0 +1,24 @@
+:root {
+  --color-bg: #000000;
+  --color-text: #ffffff;
+  --color-accent: #dc8484;
+  --color-secondary: #94ceff;
+  --color-secondary-hover: hsl(207, 100%, 75%);
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-text);
+}
+h1,
+h2,
+h3,
+h4 {
+  color: var(--color-accent);
+}
+a {
+  color: var(--color-secondary-hover);
+}
+a:hover {
+  color: var(--color-secondary-hover);
+}
