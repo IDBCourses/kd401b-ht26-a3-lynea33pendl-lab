@@ -1,10 +1,10 @@
 # Lighthouse report
 
-Generated 2026-11-13 07:59 UTC from commit `703cf27`.
+Generated 2026-12-02 21:33 UTC from commit `bed3598`.
 
 | Page | Performance | Accessibility | Best practices | SEO |
 |---|---|---|---|---|
-| /index.html | 🟢 100 | 🟢 94 | 🟢 96 | 🟢 90 |
+| /index.html | 🟢 100 | 🟢 95 | 🟢 96 | 🟢 90 |
 
 🟢 90–100 good · 🟠 50–89 needs improvement · 🔴 0–49 poor
 
