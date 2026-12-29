@@ -6,35 +6,35 @@
   --color-secondary-hover: hsl(207, 100%, 29%);
 
   /*Typografie*/
-  --h1-font-family: "Nunito Sans";
+  --h1-font-family: "Nunito Sans", Arial, sans-serif;
   --h1-font-weight: 700;
   --h1-font-size: 2.625rem;
   --h1-line-height: 1.25;
   --h1-letter-spacing: 0;
 
   /* H2 */
-  --h2-font-family: "Nunito Sans";
+  --h2-font-family: "Nunito Sans", Arial, sans-serif;
   --h2-font-weight: 700;
   --h2-font-size: 2rem;
   --h2-line-height: 1.25;
   --h2-letter-spacing: 0;
 
   /* H3 */
-  --h3-font-family: "Nunito Sans";
+  --h3-font-family: "Nunito Sans", Arial, sans-serif;
   --h3-font-weight: 600;
   --h3-font-size: 1.5rem;
   --h3-line-height: 1.33;
   --h3-letter-spacing: 0;
 
   /* Body */
-  --body-font-family: "Nunito Sans";
+  --body-font-family: "Nunito Sans", Arial, sans-serif;
   --body-font-weight: 400;
   --body-font-size: 1.125rem;
   --body-line-height: 1.5;
   --body-letter-spacing: 0;
 
   /* Caption */
-  --caption-font-family: "Nunito Sans";
+  --caption-font-family: "Nunito Sans", Arial, sans-serif;
   --caption-font-weight: 400;
   --caption-font-size: 1rem;
   --caption-line-height: 1.5;
