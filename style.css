@@ -4,11 +4,84 @@
   --color-accent: #c23838;
   --color-secondary: #006bc7;
   --color-secondary-hover: hsl(207, 100%, 29%);
+
+  /*Typografie*/
+  --h1-font-family: "Nunito Sans";
+  --h1-font-weight: 700;
+  --h1-font-size: 2.625rem;
+  --h1-line-height: 1.25;
+  --h1-letter-spacing: 0;
+
+  /* H2 */
+  --h2-font-family: "Nunito Sans";
+  --h2-font-weight: 700;
+  --h2-font-size: 2rem;
+  --h2-line-height: 1.25;
+  --h2-letter-spacing: 0;
+
+  /* H3 */
+  --h3-font-family: "Nunito Sans";
+  --h3-font-weight: 600;
+  --h3-font-size: 1.5rem;
+  --h3-line-height: 1.33;
+  --h3-letter-spacing: 0;
+
+  /* Body */
+  --body-font-family: "Nunito Sans";
+  --body-font-weight: 400;
+  --body-font-size: 1.125rem;
+  --body-line-height: 1.5;
+  --body-letter-spacing: 0;
+
+  /* Caption */
+  --caption-font-family: "Nunito Sans";
+  --caption-font-weight: 400;
+  --caption-font-size: 1rem;
+  --caption-line-height: 1.5;
+  --caption-letter-spacing: 0;
 }
+
 body {
   background-color: var(--color-bg);
   color: var(--color-text);
+  font-family: var(--body-font-family);
+  font-weight: var(--body-font-weight);
+  font-size: var(--body-font-size);
+  line-height: var(--body-line-height);
+  letter-spacing: var(--body-letter-spacing);
 }
+
+h1 {
+  font-family: var(--h1-font-family);
+  font-weight: var(--h1-font-weight);
+  font-size: var(--h1-font-size);
+  line-height: var(--h1-line-height);
+  letter-spacing: var(--h1-letter-spacing);
+}
+h2 {
+  font-family: var(--h2-font-family);
+  font-weight: var(--h2-font-weight);
+  font-size: var(--h2-font-size);
+  line-height: var(--h2-line-height);
+  letter-spacing: var(--h2-letter-spacing);
+}
+
+h3 {
+  font-family: var(--h3-font-family);
+  font-weight: var(--h3-font-weight);
+  font-size: var(--h3-font-size);
+  line-height: var(--h3-line-height);
+  letter-spacing: var(--h3-letter-spacing);
+}
+
+figcaption {
+  font-family: var(--caption-font-family);
+  font-weight: var(--caption-font-weight);
+  font-size: var(--caption-font-size);
+  line-height: var(--caption-line-height);
+  letter-spacing: var(--caption-letter-spacing);
+}
+
 h1,
 h2,
 h3,
